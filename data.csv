@@ -1,0 +1,73 @@
+case_id,os,model,backend,scenario,latency_ms,expected_label,predicted_label,top1_score,device_temp_c,power_w,expected_error,status,issue_summary
+MOB-QA-001,Windows,mobilenet_v2_int8,CPU,demo_app_startup,33.57,vehicle,vehicle,0.778,61.3,6.69,,PASS,
+MOB-QA-002,Windows,mobilenet_v2_int8,CPU,single_inference,33.48,package,package,0.743,55.6,5.07,,FAIL,prediction mismatch or low confidence
+MOB-QA-003,Windows,mobilenet_v2_int8,CPU,batch_inference,34.7,person,vehicle,0.772,59.7,6.36,,FAIL,prediction mismatch or low confidence
+MOB-QA-004,Windows,mobilenet_v2_int8,CPU,model_switching,37.49,vehicle,vehicle,0.873,62.6,5.02,,PASS,
+MOB-QA-005,Windows,mobilenet_v2_int8,CPU,stress_loop,43.6,package,package,0.76,71.2,5.84,,REVIEW,temperature near reliability threshold during stress scenario
+MOB-QA-006,Windows,mobilenet_v2_int8,CPU,invalid_input,26.64,N/A,N/A,0.0,49.7,5.24,input_validation_error,PASS,
+MOB-QA-007,Windows,mobilenet_v2_int8,NPU_SDK,demo_app_startup,19.35,vehicle,vehicle,0.91,57.7,6.43,,PASS,
+MOB-QA-008,Windows,mobilenet_v2_int8,NPU_SDK,single_inference,13.66,package,package,0.864,62.9,5.55,,PASS,
+MOB-QA-009,Windows,mobilenet_v2_int8,NPU_SDK,batch_inference,19.54,person,person,0.732,52.1,4.72,,FAIL,prediction mismatch or low confidence
+MOB-QA-010,Windows,mobilenet_v2_int8,NPU_SDK,model_switching,13.99,vehicle,package,0.781,49.8,4.69,,FAIL,prediction mismatch or low confidence
+MOB-QA-011,Windows,mobilenet_v2_int8,NPU_SDK,stress_loop,23.12,package,package,0.774,58.8,6.34,,PASS,
+MOB-QA-012,Windows,mobilenet_v2_int8,NPU_SDK,invalid_input,11.85,N/A,N/A,0.0,59.7,5.52,input_validation_error,PASS,
+MOB-QA-013,Windows,yolov5n_int8,CPU,demo_app_startup,60.31,vehicle,vehicle,0.819,65.8,6.6,,PASS,
+MOB-QA-014,Windows,yolov5n_int8,CPU,single_inference,62.27,package,package,0.898,63.2,6.94,,PASS,
+MOB-QA-015,Windows,yolov5n_int8,CPU,batch_inference,58.1,person,person,0.79,51.8,7.36,,PASS,
+MOB-QA-016,Windows,yolov5n_int8,CPU,model_switching,58.76,vehicle,vehicle,0.802,59.8,5.99,,PASS,
+MOB-QA-017,Windows,yolov5n_int8,CPU,stress_loop,68.86,package,package,0.784,64.1,5.66,,PASS,
+MOB-QA-018,Windows,yolov5n_int8,CPU,invalid_input,53.3,N/A,N/A,0.0,58.5,7.24,input_validation_error,PASS,
+MOB-QA-019,Windows,yolov5n_int8,NPU_SDK,demo_app_startup,39.3,vehicle,vehicle,0.852,49.6,4.12,,PASS,
+MOB-QA-020,Windows,yolov5n_int8,NPU_SDK,single_inference,42.25,package,package,0.883,62.3,5.06,,PASS,
+MOB-QA-021,Windows,yolov5n_int8,NPU_SDK,batch_inference,43.71,person,person,0.858,65.5,6.15,,PASS,
+MOB-QA-022,Windows,yolov5n_int8,NPU_SDK,model_switching,42.14,vehicle,package,0.907,60.3,5.34,,FAIL,prediction mismatch or low confidence
+MOB-QA-023,Windows,yolov5n_int8,NPU_SDK,stress_loop,48.55,package,package,0.833,62.2,6.38,,PASS,
+MOB-QA-024,Windows,yolov5n_int8,NPU_SDK,invalid_input,42.27,N/A,N/A,0.0,63.8,4.66,input_validation_error,PASS,
+MOB-QA-025,Windows,resnet18_fp16,CPU,demo_app_startup,49.12,vehicle,vehicle,0.946,53.4,6.6,,PASS,
+MOB-QA-026,Windows,resnet18_fp16,CPU,single_inference,50.99,package,package,0.76,61.7,6.35,,PASS,
+MOB-QA-027,Windows,resnet18_fp16,CPU,batch_inference,51.66,person,vehicle,0.804,48.4,7.32,,FAIL,prediction mismatch or low confidence
+MOB-QA-028,Windows,resnet18_fp16,CPU,model_switching,47.37,vehicle,vehicle,0.936,53.5,5.14,,PASS,
+MOB-QA-029,Windows,resnet18_fp16,CPU,stress_loop,64.24,package,package,0.846,55.2,6.9,,PASS,
+MOB-QA-030,Windows,resnet18_fp16,CPU,invalid_input,42.96,N/A,N/A,0.0,61.8,5.32,input_validation_error,FAIL,invalid input did not return deterministic error code
+MOB-QA-031,Windows,resnet18_fp16,NPU_SDK,demo_app_startup,30.26,vehicle,vehicle,0.947,55.6,4.53,,PASS,
+MOB-QA-032,Windows,resnet18_fp16,NPU_SDK,single_inference,34.59,package,package,0.91,51.6,4.78,,PASS,
+MOB-QA-033,Windows,resnet18_fp16,NPU_SDK,batch_inference,38.34,person,person,0.855,50.2,4.56,,PASS,
+MOB-QA-034,Windows,resnet18_fp16,NPU_SDK,model_switching,33.87,vehicle,vehicle,0.873,52.1,4.55,,PASS,
+MOB-QA-035,Windows,resnet18_fp16,NPU_SDK,stress_loop,45.82,package,package,0.955,69.5,4.18,,REVIEW,temperature near reliability threshold during stress scenario
+MOB-QA-036,Windows,resnet18_fp16,NPU_SDK,invalid_input,32.83,N/A,N/A,0.0,52.3,5.67,input_validation_error,PASS,
+MOB-QA-037,Linux,mobilenet_v2_int8,CPU,demo_app_startup,30.36,vehicle,vehicle,0.868,56.5,6.96,,PASS,
+MOB-QA-038,Linux,mobilenet_v2_int8,CPU,single_inference,31.56,package,package,0.77,49.7,6.08,,PASS,
+MOB-QA-039,Linux,mobilenet_v2_int8,CPU,batch_inference,27.02,person,person,0.895,65.7,5.25,,PASS,
+MOB-QA-040,Linux,mobilenet_v2_int8,CPU,model_switching,31.55,vehicle,vehicle,0.808,63.5,5.62,,PASS,
+MOB-QA-041,Linux,mobilenet_v2_int8,CPU,stress_loop,39.2,package,package,0.792,58.5,7.31,,PASS,
+MOB-QA-042,Linux,mobilenet_v2_int8,CPU,invalid_input,30.05,N/A,N/A,0.0,56.0,7.15,input_validation_error,PASS,
+MOB-QA-043,Linux,mobilenet_v2_int8,NPU_SDK,demo_app_startup,12.08,vehicle,vehicle,0.937,65.4,6.32,,PASS,
+MOB-QA-044,Linux,mobilenet_v2_int8,NPU_SDK,single_inference,12.7,package,package,0.763,56.7,4.53,,PASS,
+MOB-QA-045,Linux,mobilenet_v2_int8,NPU_SDK,batch_inference,12.15,person,person,0.976,52.8,5.96,,PASS,
+MOB-QA-046,Linux,mobilenet_v2_int8,NPU_SDK,model_switching,13.61,vehicle,vehicle,0.83,65.2,6.49,,PASS,
+MOB-QA-047,Linux,mobilenet_v2_int8,NPU_SDK,stress_loop,16.51,package,package,0.797,71.4,5.45,,REVIEW,temperature near reliability threshold during stress scenario
+MOB-QA-048,Linux,mobilenet_v2_int8,NPU_SDK,invalid_input,8.36,N/A,N/A,0.0,57.8,5.87,input_validation_error,PASS,
+MOB-QA-049,Linux,yolov5n_int8,CPU,demo_app_startup,57.72,vehicle,vehicle,0.942,50.8,7.4,,PASS,
+MOB-QA-050,Linux,yolov5n_int8,CPU,single_inference,55.4,package,package,0.768,58.7,6.69,,PASS,
+MOB-QA-051,Linux,yolov5n_int8,CPU,batch_inference,54.14,person,person,0.784,58.7,6.55,,PASS,
+MOB-QA-052,Linux,yolov5n_int8,CPU,model_switching,55.51,vehicle,vehicle,0.872,57.4,7.34,,PASS,
+MOB-QA-053,Linux,yolov5n_int8,CPU,stress_loop,63.35,package,package,0.823,66.1,5.75,,PASS,
+MOB-QA-054,Linux,yolov5n_int8,CPU,invalid_input,55.57,N/A,N/A,0.0,53.7,6.88,input_validation_error,PASS,
+MOB-QA-055,Linux,yolov5n_int8,NPU_SDK,demo_app_startup,39.98,vehicle,vehicle,0.979,49.3,4.53,,PASS,
+MOB-QA-056,Linux,yolov5n_int8,NPU_SDK,single_inference,38.46,package,package,0.963,63.9,6.2,,PASS,
+MOB-QA-057,Linux,yolov5n_int8,NPU_SDK,batch_inference,35.8,person,person,0.903,59.0,6.47,,PASS,
+MOB-QA-058,Linux,yolov5n_int8,NPU_SDK,model_switching,38.29,vehicle,vehicle,0.722,62.7,4.75,,FAIL,prediction mismatch or low confidence
+MOB-QA-059,Linux,yolov5n_int8,NPU_SDK,stress_loop,41.33,package,package,0.75,55.9,5.38,,PASS,
+MOB-QA-060,Linux,yolov5n_int8,NPU_SDK,invalid_input,27.93,N/A,N/A,0.0,52.9,5.51,input_validation_error,FAIL,invalid input did not return deterministic error code
+MOB-QA-061,Linux,resnet18_fp16,CPU,demo_app_startup,46.59,vehicle,vehicle,0.789,56.8,7.26,,PASS,
+MOB-QA-062,Linux,resnet18_fp16,CPU,single_inference,45.02,package,package,0.744,55.6,5.69,,FAIL,prediction mismatch or low confidence
+MOB-QA-063,Linux,resnet18_fp16,CPU,batch_inference,52.15,person,person,0.788,61.3,6.38,,PASS,
+MOB-QA-064,Linux,resnet18_fp16,CPU,model_switching,47.11,vehicle,vehicle,0.723,49.4,7.21,,FAIL,prediction mismatch or low confidence
+MOB-QA-065,Linux,resnet18_fp16,CPU,stress_loop,58.1,package,package,0.871,56.7,5.32,,PASS,
+MOB-QA-066,Linux,resnet18_fp16,CPU,invalid_input,41.86,N/A,N/A,0.0,53.5,7.25,input_validation_error,PASS,
+MOB-QA-067,Linux,resnet18_fp16,NPU_SDK,demo_app_startup,31.7,vehicle,vehicle,0.775,52.5,4.26,,PASS,
+MOB-QA-068,Linux,resnet18_fp16,NPU_SDK,single_inference,24.29,package,package,0.95,55.3,5.55,,PASS,
+MOB-QA-069,Linux,resnet18_fp16,NPU_SDK,batch_inference,33.9,person,person,0.974,62.6,6.2,,PASS,
+MOB-QA-070,Linux,resnet18_fp16,NPU_SDK,model_switching,35.71,vehicle,package,0.912,54.0,6.33,,FAIL,prediction mismatch or low confidence
+MOB-QA-071,Linux,resnet18_fp16,NPU_SDK,stress_loop,39.93,package,package,0.789,68.2,4.27,,REVIEW,temperature near reliability threshold during stress scenario
+MOB-QA-072,Linux,resnet18_fp16,NPU_SDK,invalid_input,21.33,N/A,N/A,0.0,63.7,6.15,input_validation_error,PASS,
